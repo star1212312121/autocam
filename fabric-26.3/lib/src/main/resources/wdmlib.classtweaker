@@ -1,0 +1,35 @@
+classTweaker	v1	official
+transitive-accessible	field	net/minecraft/client/gui/GuiGraphicsExtractor	guiRenderState	Lnet/minecraft/client/renderer/state/gui/GuiRenderState;
+transitive-accessible	field	net/minecraft/client/gui/GuiGraphicsExtractor	scissorStack	Lnet/minecraft/client/gui/GuiGraphicsExtractor$ScissorStack;
+transitive-accessible	class	net/minecraft/client/gui/GuiGraphicsExtractor$ScissorStack
+transitive-accessible	method	net/minecraft/client/gui/GuiGraphicsExtractor$ScissorStack	peek	()Lnet/minecraft/client/gui/navigation/ScreenRectangle;
+transitive-accessible	field	net/minecraft/world/level/storage/TagValueInput	input	Lnet/minecraft/nbt/CompoundTag;
+transitive-accessible	field	net/minecraft/world/level/storage/TagValueOutput	output	Lnet/minecraft/nbt/CompoundTag;
+transitive-accessible	method	net/minecraft/world/level/Level	getEntities	()Lnet/minecraft/world/level/entity/LevelEntityGetter;
+transitive-accessible	method	net/minecraft/client/multiplayer/ClientLevel	getEntities	()Lnet/minecraft/world/level/entity/LevelEntityGetter;
+transitive-accessible	field	net/minecraft/world/entity/WalkAnimationState	speedOld	F
+transitive-accessible	field	net/minecraft/world/entity/WalkAnimationState	speed	F
+transitive-accessible	field	net/minecraft/world/entity/WalkAnimationState	position	F
+transitive-accessible	field	net/minecraft/world/entity/Entity	levelCallback	Lnet/minecraft/world/level/entity/EntityInLevelCallback;
+transitive-accessible	field	net/minecraft/client/color/item/ItemTintSources	ID_MAPPER	Lnet/minecraft/util/ExtraCodecs$LateBoundIdMapper;
+transitive-accessible	field	net/minecraft/client/renderer/item/properties/numeric/RangeSelectItemModelProperties	ID_MAPPER	Lnet/minecraft/util/ExtraCodecs$LateBoundIdMapper;
+transitive-accessible	method	net/minecraft/client/renderer/blockentity/BlockEntityRenderers	register	(Lnet/minecraft/world/level/block/entity/BlockEntityType;Lnet/minecraft/client/renderer/blockentity/BlockEntityRendererProvider;)V
+transitive-accessible	method	net/minecraft/client/renderer/entity/EntityRenderers	register	(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/client/renderer/entity/EntityRendererProvider;)V
+transitive-accessible	method	com/mojang/blaze3d/platform/NativeImage	getPixelABGR	(II)I
+transitive-accessible	field	net/minecraft/client/model/geom/ModelPart	children	Ljava/util/Map;
+transitive-accessible	method	net/minecraft/client/Camera	setPosition	(Lnet/minecraft/world/phys/Vec3;)V
+transitive-accessible	field	net/minecraft/client/gui/Hud	isHidden	Z
+transitive-accessible	field	net/minecraft/client/gui/Gui	screen	Lnet/minecraft/client/gui/screens/Screen;
+transitive-accessible	field	net/minecraft/server/network/ServerCommonPacketListenerImpl	connection	Lnet/minecraft/network/Connection;
+transitive-accessible	field	net/minecraft/network/Connection	channel	Lio/netty/channel/Channel;
+transitive-accessible	method	com/mojang/blaze3d/platform/NativeImage	writeToChannel	(Ljava/nio/channels/WritableByteChannel;)Z
+transitive-accessible	field	net/minecraft/client/renderer/RenderPipelines	ENTITY_NO_LIGHTMAP_SNIPPET	Lcom/mojang/renderpearl/api/pipeline/RenderPipeline$Snippet;
+transitive-accessible	field	net/minecraft/client/renderer/RenderPipelines	EYES_SNIPPET	Lcom/mojang/renderpearl/api/pipeline/RenderPipeline$Snippet;
+transitive-accessible	method	net/minecraft/client/renderer/RenderPipelines	register	(Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;)Lcom/mojang/renderpearl/api/pipeline/RenderPipeline;
+transitive-accessible	method	net/minecraft/client/renderer/RenderPipelines	register	(Lnet/minecraft/client/renderer/oit/OitPipelineSet;)Lnet/minecraft/client/renderer/oit/OitPipelineSet;
+transitive-accessible	method	net/minecraft/client/renderer/rendertype/RenderType	create	(Ljava/lang/String;Lnet/minecraft/client/renderer/rendertype/RenderSetup;)Lnet/minecraft/client/renderer/rendertype/RenderType;
+transitive-accessible	field	net/minecraft/client/renderer/texture/SpriteContents	originalImage	Lcom/mojang/blaze3d/platform/NativeImage;
+transitive-accessible	field	net/minecraft/world/entity/Entity	onGround	Z
+transitive-accessible	field	net/minecraft/server/level/ChunkMap	entityMap	Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;
+transitive-accessible	class	net/minecraft/server/level/ChunkMap$TrackedEntity
+transitive-accessible	field	net/minecraft/server/level/ChunkMap$TrackedEntity	seenBy	Ljava/util/Set;

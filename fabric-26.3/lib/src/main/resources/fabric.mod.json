@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "wdmlib",
+  "version": "0.2.12+mc26.3",
+  "name": "WDM Library",
+  "description": "Shared base of the WDM mods: config files, registration and messages.",
+  "authors": ["seaz"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.seaz.wdmlib.WdmLib"],
+    "client": ["com.seaz.wdmlib.client.WdmLibClient"]
+  },
+  "mixins": ["wdmlib.mixins.json"],
+  "accessWidener": "wdmlib.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}

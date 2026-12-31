@@ -1,0 +1,15 @@
+# Forge
+.gradle/
+build/
+run/
+run-server/
+
+# Fabric 26.3: jars you fetch yourself, see fabric-26.3/tool/BUILD.txt
+fabric-26.3/libs/
+fabric-26.3/cache/
+__pycache__/
+
+# editors
+.idea/
+.vscode/
+*.iml

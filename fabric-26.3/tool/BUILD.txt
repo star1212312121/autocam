@@ -1,0 +1,18 @@
+How to build this source (Minecraft 26.3, Fabric)
+
+26.3 is not obfuscated, so plain javac is enough; there is no Gradle project.
+
+You need:
+- JDK 25 and Python 3 (the path of the JDK is at the top of tool/build_mod.py)
+- the Modrinth app with a Fabric 26.3 instance started once: the game, loader and library jars are read from its shared folder
+- a folder "libs" next to "tool" with the jars of Fabric API, MixinExtras, Sodium and Iris for 26.3, and in "libs/fabric-api"
+  the module jars that lie inside the Fabric API jar (META-INF/jars)
+- an empty folder "cache" next to "tool"
+
+Then:
+    python -I -X utf8 tool/build_mod.py lib wdmlib-mc26.3.jar
+    python -I -X utf8 tool/build_mod.py mods/autocam autocam-1.4.0+mc26.3.jar
+
+The first line builds the shared library, which becomes part of the mod's jar.
+
+The folder "stubs" stands in for Fair Roll while compiling. In the game Fair Roll is optional.
